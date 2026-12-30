@@ -145,6 +145,8 @@ switch (pilihan){
         adcToVoltage(pilihan_dua, raw_value);
     }
 
+    default:
+    cout << "Not an option";
 
 }
 }
