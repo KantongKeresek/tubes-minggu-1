@@ -74,7 +74,7 @@ cout << "=== Converter ===\n";
 cout << " ";
 cout << "1. Heat Unit \n" ;
 cout << "2. ADC Reading to Voltage \n" ;
-cout << "3. Echo Time to Distance \n" ;
+
 
 int pilihan;
 cout << "Choose: ";
